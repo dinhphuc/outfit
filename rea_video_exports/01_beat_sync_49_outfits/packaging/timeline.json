@@ -1,0 +1,135 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.0,
+      "t1": 4.1,
+      "text": "开启我2026秋日穿搭第一弹/（49套）",
+      "lines": [
+        "开启我2026秋日穿搭第一弹",
+        "（49套）"
+      ],
+      "bbox": [
+        0.1125,
+        0.5375,
+        0.7736,
+        0.075
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#fcfcfc",
+        "stroke_name": "black",
+        "stroke": "#0a0607",
+        "stroke_ratio": 0.027,
+        "weight": 0.08
+      },
+      "style_zh": "white text, black outline, line height 3.8% (about 72px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 17.0,
+      "t1": 17.1,
+      "text": "aveYAWae",
+      "lines": [
+        "aveYAWae"
+      ],
+      "bbox": [
+        0.4236,
+        0.5305,
+        0.1764,
+        0.032
+      ],
+      "style": {
+        "fill_name": "grey",
+        "fill": "#3d362d",
+        "weight": 0.047
+      },
+      "style_zh": "grey text, line height 3.2% (about 61px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "huazi",
+      "kind_zh": "styled text",
+      "t0": 17.0,
+      "t1": 17.1,
+      "text": "JJ",
+      "lines": [
+        "JJ"
+      ],
+      "bbox": [
+        0.4458,
+        0.5555,
+        0.1403,
+        0.0805
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#2c2827",
+        "stroke_name": "grey",
+        "stroke": "#b7ad9d",
+        "stroke_ratio": 0.01,
+        "weight": 0.093
+      },
+      "style_zh": "black text, grey outline, line height 8.1% (about 155px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 20.61,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 21.33,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    }
+  ]
+}

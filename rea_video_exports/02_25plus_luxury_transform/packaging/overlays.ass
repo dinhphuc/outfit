@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,79,&H00FDFCF9,&H0000FFFF,&H00A9ABB2,&H00A9ABB2,0,0,0,0,100,100,0,0,3,8,0,5,0,0,0,1
+Style: label_2,Sans,47,&H00FAFBF8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.40,0:00:04.10,label_1,,0,0,0,,{\pos(530,1067)}当我意识到过了25岁\N就得穿点显贵的
+Dialogue: 1,0:00:04.10,0:00:10.50,label_2,,0,0,0,,{\pos(847,670)}165/100

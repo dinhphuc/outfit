@@ -1,0 +1,990 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.13",
+      "label_probs": {
+        "code_render": 0.55,
+        "static_hold": 0.45
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "4-frame static graphic poster collage combining 7 cutout photos of the creator over a designed typography background ('Summer Luxurious Outfits')."
+      ],
+      "description": "4-frame magazine collage cover card featuring 7 cutout outfit poses and 'Summer Luxurious Outfits' typography.",
+      "narrative": {
+        "role": "hook",
+        "point": "Embedded 4-frame magazine poster cover for high click-through in search/feed"
+      },
+      "embedded_assets": [
+        {
+          "kind": "photo",
+          "where": "full frame collage",
+          "description": "7 cutout photos of creator in outfits",
+          "is_real_material": true
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.13-4.07",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) real live-action indoor shot with natural body turn, real cloth wrinkles, and consistent room geometry."
+      ],
+      "description": "Before shot: creator in casual oversized white t-shirt, loose black pants, and tied hair looking plain in living room with hook caption.",
+      "narrative": {
+        "role": "hook",
+        "point": "Relatable 'plain Before' state + 25-year-old wardrobe upgrade realization"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "4.07-4.63",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #1: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #1 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "4.63-5.23",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #2: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #2 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "5.23-5.83",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #3: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #3 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "5.83-6.43",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #4: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #4 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "6.43-7.00",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #5: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #5 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "7.00-7.57",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #6: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #6 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "7.57-8.17",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #7: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #7 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "8.17-8.73",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #8: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #8 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "8.73-9.33",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #9: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #9 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "9.33-9.90",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #10: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #10 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "9.90-10.50",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Native 30fps (dup_ratio=0) live-action shot on locked tripod; natural skirt sway, real footwear and shadow contact on wood floor."
+      ],
+      "description": "After transformation outfit #11: creator in 25+ light-mature luxurious outfit posing in bright hallway with '165/100' watermark.",
+      "narrative": {
+        "role": "proof",
+        "point": "Quiet-luxury 25+ outfit demonstration #11 at 0.58s beat cadence"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Clean Korean neutral-warm natural grade: slightly lifted blacks, clean skin tones, moderate-low background saturation so garment colors pop"
+        }
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "1 graphic cover frame + 2 locked-tripod indoor setups (living room plain Before angle + bright hallway corner with paper lantern After angle)",
+      "gear_guess": "Smartphone main rear camera on waist-high tripod"
+    },
+    "lighting": {
+      "lighting_overall": "Bright frontal-left soft key light (window/softbox) + overhead white paper lantern practical creating airy high-key quiet-luxury look"
+    },
+    "grade": {
+      "grade_overall": "Airy neutral-bright magazine grade: crisp whites, soft pastel lavender/sage/cream tones, rainbow flare accent on transformation cut at 4.07s"
+    },
+    "editing": {
+      "editing": "0.13s cover frame -> 3.93s Before setup -> rainbow lens-flare beat drop at frame @122 (4.07s) -> 11 outfits at 0.58s uniform cadence"
+    },
+    "format": {
+      "format": "Before/After Age-Awakening Transformation + Fast Lookbook (25+显贵变装合集)"
+    }
+  },
+  "story": {
+    "summary": "25+ age-milestone transformation short contrasting a plain casual t-shirt look against 11 quiet-luxury outfits in 10.5 seconds.",
+    "hook": "0.0-0.13s embedded magazine collage cover frame ('Summer Luxurious Outfits'), followed by 0.13-4.07s relatable plain outfit hook with bold statement '当我意识到过了25岁 就得穿点显贵的' + ding SFX at 3.0s.",
+    "highlights": [
+      "0.00-0.13s (4 frames) Pre-baked magazine cutout collage thumbnail embedded inside the video start guarantees a high-CTR profile/search cover.",
+      "0.13-4.07s Psychological age-trigger hook ('Past 25, dress more luxurious') + plain casual Before outfit sparks comment debate while setting up transformation.",
+      "4.07-10.50s 11 quiet-luxury outfits cut every 0.58s to 136 BPM beat with persistent '165/100' height/weight spec watermark on right wall."
+    ]
+  },
+  "cast": {
+    "style": "Live-action high-key indoor fashion videography mixed with a 4-frame magazine cutout graphic cover card at 0.0s.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "@郭一一 (165cm / 50kg Creator)",
+        "kind": "person",
+        "look": "Woman aged 25+, 165cm 50kg, long dark wavy hair, wearing plain white tee in #2 and 11 elegant light-mature outfits in #3-#13",
+        "role": "Model / creator",
+        "voice": "none (136 BPM BGM + ding SFX)",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Graphic magazine cover card",
+        "when": "0.0-0.13s",
+        "look": "Light grey poster collage with 7 cutout figures and serif title",
+        "shots": [
+          1
+        ]
+      },
+      {
+        "id": "S2",
+        "where": "Living room / entryway Before corner",
+        "when": "0.13-4.07s",
+        "look": "Casual room background with wall art",
+        "shots": [
+          2
+        ]
+      },
+      {
+        "id": "S3",
+        "where": "Bright white-door hallway with round paper pendant lamp and wood floor",
+        "when": "4.07-10.50s",
+        "look": "Clean quiet-luxury apartment backdrop",
+        "shots": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Satin skirts, knit vests, structured bags",
+        "note": "Quiet-luxury 25+ wardrobe pieces",
+        "shots": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

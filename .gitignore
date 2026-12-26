@@ -1,0 +1,53 @@
+# ==========================================================
+# .gitignore — Dự án Nghiên cứu & Sản xuất Video Thời trang
+# ==========================================================
+
+# 1. Tệp video gốc tải về & media dung lượng lớn
+sample_videos/*.mp4
+sample_videos/*.mov
+sample_videos/*.webm
+*.mkv
+*.avi
+
+# 2. Dữ liệu trung gian nặng từ rea-video (giữ lại VIDEO.md & video/*.md nhẹ nếu cần)
+rea_video_exports/*/stems/
+rea_video_exports/*/sfx/
+rea_video_exports/*/shots/
+rea_video_exports/*/moments/
+rea_video_exports/*/drive/
+rea_video_exports/*/remake/refs/
+rea_video_exports/*/breakdown.json
+rea_video_exports/*/audio.png
+rea_video_exports/*/report.pdf
+
+# 3. Gói bản sao trung gian xuất đi NotebookLM / Google Drive
+notebooklm_sources/*.pdf
+
+# 4. Môi trường Python / Node / Tooling cục bộ
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+node_modules/
+
+# 5. Biến môi trường, API Keys & Cấu hình nhạy cảm
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# 6. Tệp tạm của Hệ điều hành & Trình soạn thảo (Windows / macOS / VSCode)
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.temp
+*.log
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/

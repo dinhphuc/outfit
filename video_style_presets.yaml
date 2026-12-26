@@ -1,0 +1,202 @@
+# Consolidated Video Style Presets exported & verified via JuneYaooo/rea-video
+# Resolution baseline: 1080x1920 (9:16 vertical), 30.0 fps
+schema_version: "1.0"
+generator: "rea-video 0.1.0 + antigravity visual review"
+canvas:
+  resolution: "1080x1920"
+  aspect_ratio: "9:16"
+  fps: 30.0
+
+universal_douyin_fashion_rules:
+  golden_beat_drop_timestamp_sec: 4.07   # Frame @122 (@122 to @129 across 3/4 viral samples)
+  tripod_height_cm: "100-115"            # Waist-to-lower-chest height, slightly low angle (+3 to +5 deg tilt up)
+  framing_margins:
+    headroom_pct: 12
+    footroom_pct: 8
+    subject_alignment: "center vertical axis, flanked by doorframes or furniture horizontal hip-line"
+  lighting_ratio_stops: "0.3 to 1.1 stops (1.2:1 to 2.1:1 soft frontal/three-quarter key + wall bounce)"
+
+styles:
+  - id: "style_01_beat_sync_lookbook"
+    name: "Multi-Outfit Beat-Sync Match-Cut Lookbook (卡点换装合集)"
+    reference_sample: "sample_videos/01_beat_sync_49_outfits.mp4"
+    rea_video_package: "rea_video_exports/01_beat_sync_49_outfits/VIDEO.md"
+    target_goal: "Top-of-funnel mega-viral reach & massive Save rate (45%+ Save/Like)"
+    target_audience: "Women 20-26, Petite (150-160cm), Korean daily casual/commute"
+    duration_range_sec: [15, 25]
+    pacing_and_rhythm:
+      measured_cuts_per_min: 79.2
+      outfit_switch_interval_sec: [0.41, 0.47]   # 12-14 frames @ 30fps = 1 beat @ 128 BPM
+      structure:
+        - phase: "hook_anticipation"
+          time_sec: "0.00-4.07"
+          frames: "0-121"
+          shot_size: "medium close-up (eye-level)"
+          action: "Creator in relatable pajamas + glasses at home preparing; audio silent/ambient until 3.49s build-up"
+        - phase: "beat_drop_montage"
+          time_sec: "4.07-24.23"
+          frames: "122-726"
+          shot_size: "full shot (locked tripod, floor tape mark)"
+          action: "32-49 outfits hard-cut strictly on every beat, zero flash/zoom transitions"
+    camera_lighting_grade:
+      support: "locked tripod (2 setups in 1 apartment)"
+      lighting_ratio: "2.1:1 (1.1 stops)"
+      color_temp_k: "4500-5000K (warm-neutral)"
+      lighting_setup: "Soft overhead + frontal diffused indoor light bounced between narrow off-white hallway walls"
+      color_grade: "Korean creamy neutral (韩系奶油风): clean whites, lifted shadows, accurate garment colors"
+    audio_spec:
+      voiceover: false
+      bgm_bpm: 128
+      bgm_key: "F major"
+      loudness_dbfs: -11.2
+      peak_dbfs: 0.0
+      music_entry_sec: 3.49
+      section_drop_sec: 4.07
+    packaging_overlays_1080x1920:
+      cover_design: "3x3 grid collage of 9 best full-body frames"
+      hook_title:
+        time_sec: "0.00-4.10"
+        position: "center (y ~ 48%)"
+        font_height_px: 72          # 3.8% of 1920px
+        style: "white bold sans-serif, 3px black outline"
+      body_overlays: "None (0% text clutter during rapid outfit showcase)"
+
+  - id: "style_02_25plus_transformation"
+    name: "25+ Age-Awakening Before/After Transformation (25+显贵变装)"
+    reference_sample: "sample_videos/02_25plus_luxury_transform.mp4"
+    rea_video_package: "rea_video_exports/02_25plus_luxury_transform/VIDEO.md"
+    target_goal: "High Share + Save rate & emotional resonance with 25-29 upgrading wardrobe"
+    target_audience: "Women 25-29 transitioning from casual youth clothes to Quiet Luxury (显贵/轻熟)"
+    duration_range_sec: [10, 15]
+    pacing_and_rhythm:
+      measured_cuts_per_min: 68.6
+      outfit_switch_interval_sec: [0.57, 0.60]   # 17-18 frames @ 30fps
+      structure:
+        - phase: "embedded_poster_cover"
+          time_sec: "0.00-0.13"
+          frames: "0-3"
+          shot_size: "graphic poster card (code_render / static_hold)"
+          action: "4-frame magazine cutout collage ('Summer Luxurious Outfits') baked into video start for feed cover"
+        - phase: "relatable_before_hook"
+          time_sec: "0.13-4.07"
+          frames: "4-121"
+          shot_size: "full shot"
+          action: "Plain oversized white tee + loose black pants + messy bun; ding SFX at 3.0s"
+        - phase: "after_luxury_montage"
+          time_sec: "4.07-10.50"
+          frames: "122-314"
+          shot_size: "full shot (upgraded brighter hallway corner + rainbow lens flare on frame @122)"
+          action: "11 quiet-luxury outfits cut every 0.58s with subtle skirt/bag motion"
+    camera_lighting_grade:
+      support: "locked tripod"
+      lighting_ratio: "1.2:1 (0.3 stops — ultra-flat high-key beauty lighting)"
+      color_temp_k: "4800-5200K (bright neutral daylight)"
+      lighting_setup: "Large frontal softbox / window key + overhead white paper lantern practical"
+      color_grade: "Airy high-key magazine grade, crisp whites, soft pastel & satin sheen preservation"
+    audio_spec:
+      voiceover: false
+      bgm_bpm: 136
+      bgm_key: "C major"
+      loudness_dbfs: -18.9
+      sfx_hits:
+        - time_sec: 3.0
+          type: "ding (awakening cue before 4.07s drop)"
+    packaging_overlays_1080x1920:
+      embedded_cover_title:
+        time_sec: "0.00-0.13"
+        font_height_px: [84, 57]    # 4.4% + 3.0%
+      hook_caption:
+        time_sec: "0.40-4.10"
+        position: "center"
+        font_height_px: 86          # 4.5% of 1920px
+        style: "white bold text, black outline, subtle translucent grey backing"
+      persistent_body_spec_tag:
+        time_sec: "4.10-10.50"
+        text_example: "165/100"
+        position: "middle-right wall (x ~ 82%, y ~ 28%)"
+        font_height_px: 50          # 2.6% of 1920px
+        style: "clean minimal white text, no box"
+
+  - id: "style_03_boutique_intellectual_runway"
+    name: "Editorial Studio Runway & Progressive Layering (高智感/体制内轻熟展示)"
+    reference_sample: "sample_videos/03_commute_intellectual_aura.mp4"
+    rea_video_package: "rea_video_exports/03_commute_intellectual_aura/VIDEO.md"
+    target_goal: "High-ticket brand positioning & high AOV conversion (Local Brand / Designer Shop)"
+    target_audience: "Women 25-29 office professionals, corporate/civil service (体制内/高智感/姐感)"
+    duration_range_sec: [28, 36]
+    pacing_and_rhythm:
+      measured_cuts_per_min: 30.0
+      chapter_duration_sec: 8.0     # Exactly 8.0s per Look x 4 Looks = 32.0s
+      shot_duration_range_sec: [0.7, 2.4]
+      internal_8s_look_choreography:
+        - "Step A (1.5-2.4s): Inner base silhouette (fitted knit + skirt/trousers)"
+        - "Step B (0.7-1.4s): Jump-cut outer layer on (blazer / jacket / draped scarf + bag)"
+        - "Step C (0.7-2.3s): 360-degree hair-flip turn showing back tailoring & drape"
+        - "Step D (1.1-1.3s): Confident runway stride straight toward camera (+ optional sunglasses)"
+    camera_lighting_grade:
+      support: "heavy studio locked tripod at ~100cm waist height with 3.5m walking depth"
+      set_design_hack: "Horizontal walnut console table placed behind model at mid-thigh/hip height to visually elongate legs by ~20%"
+      lighting_ratio: "1.3:1 (0.4 stops) medium-soft sculptural contrast"
+      color_temp_k: "Mixed 3500K warm ceiling accent spots + 4800K front-left softbox against cool grey micro-cement wall"
+      color_grade: "Desaturated 'Intellectual Grey' (高级灰/淡人风), deep blacks, warm wood & skin separation"
+    audio_spec:
+      voiceover: false
+      bgm_bpm: 106
+      bgm_key: "C major (sung female R&B/pop groove)"
+      loudness_dbfs: -8.7
+      beat_cut_alignment_pct: 31
+    packaging_overlays_1080x1920:
+      persistent_chapter_label:
+        texts: ["look1", "look2", "look3", "look4"]
+        spans_sec: ["0.0-8.0", "8.0-16.4", "16.4-24.0", "24.0-32.0"]
+        position: "top-left corner (x ~ 10%, y ~ 7%)"
+        font_height_px: 88          # 4.5%-4.8% of 1920px
+        style: "editorial serif white/light-grey bold text, zero flashy stickers"
+
+  - id: "style_04_immersive_multi_wear_tutorial"
+    name: "Immersive Results-First Multi-Way Dressing Tutorial (沉浸式一衣多搭口播)"
+    reference_sample: "sample_videos/04_immersive_one_piece_multi_wear.mp4"
+    rea_video_package: "rea_video_exports/04_immersive_one_piece_multi_wear/VIDEO.md"
+    target_goal: "Direct E-Commerce / Affiliate conversion + Ultra-high Save rate (48%+ Save/Like)"
+    target_audience: "Women 20-29 practical shoppers seeking capsule versatility (一衣多穿 / 不露腿)"
+    duration_range_sec: [60, 95]
+    pacing_and_rhythm:
+      measured_cuts_per_min: 20.2
+      average_shot_sec: 2.97
+      source_cadence: "24fps cinema timeline (exported/transcoded to 30fps)"
+      structure:
+        - phase: "results_first_teaser_montage"
+          time_sec: "0.00-4.33"
+          frames: "0-129"
+          action: "7 completed outfits cut rapidly (~0.61s/shot) under persistent POV pain-point title banner"
+        - phase: "4_product_chapters_x_2_ways"
+          time_sec: "4.33-92.03"
+          chapters_start_sec: [4.33, 24.83, 46.77, 64.87]
+          chapter_blueprint:
+            - "1. Tactile Close-Up (1.8-2.4s): Walk close to lens holding garment so background blurs; show fabric loft/texture + top-left SKU tag"
+            - "2. Way A Live Layering (8-10s): Step back to bedroom rug in base wear; layer shirt/vest/coat/buttons/scarf step-by-step via crisp jump cuts"
+            - "3. Way B + Outfit Bridge (8-10s): Swap pants/skirt & pull drawstring/hat; bridge seamlessly into next jacket using the same inner base"
+    camera_lighting_grade:
+      support: "locked tripod in lived-in cozy apartment bedroom/hallway corner (rug, sofa edge, wall canvas)"
+      lighting_ratio: "1.4:1 (0.4 stops) three-quarter key + fill"
+      color_temp_k: "4000-4300K (warm cozy domestic cream)"
+      color_grade: "Warm domestic cream aesthetic (居家奶油暖调), soft highlights preserving pastel/white fabric detail"
+    audio_spec:
+      voiceover: true
+      voice_presence_pct: 92.2
+      voice_style: "Brisk, warm, intimate bestie-in-bedroom female voiceover (~2.2 lines/sec), laid smoothly across jump cuts"
+      bgm: "None or barely audible (-30 dBFS+) so voice dominates 100%"
+      loudness_dbfs: -11.0
+    packaging_overlays_1080x1920:
+      teaser_pov_banner:
+        time_sec: "0.00-4.33"
+        position: "top-center (y ~ 12%)"
+        text_template: "pov：一个人在家研究[品类名]穿搭\n都是[核心痛点]，[季节场景]\n（一衣多搭版）"
+      chapter_sku_badge:
+        position: "top-left (y ~ 10%)"
+        text_template: "第X件 | [品牌/款名（货号XXXX）]"
+      conversational_subtitles:
+        line_count_per_90s: ~110
+        position: "lower-third (y ~ 73%)"
+        font_height_px: 58          # 3.0% of 1920px
+        style: "white text, thin black outline, dynamic keyword color highlight synced to speech"

@@ -1,0 +1,2664 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.77",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #1 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "0.77-1.43",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #2 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "1.43-1.77",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #3 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "1.77-2.17",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #4 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "2.17-2.97",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #5 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "2.97-3.83",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #6 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "3.83-4.33",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Opening teaser cut #7 (0.0-4.3s): finished non-leg-exposing winter puffer outfit previewed under POV title banner.",
+      "narrative": {
+        "role": "hook",
+        "point": "Fast 7-outfit finished result teaser in first 4.3s to hook winter styling viewers"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "4.33-6.73",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Chapter 1 intro shot: creator holds puffer jacket #1 close to lens showing fabric loft (background softly blurred) before stepping back onto rug.",
+      "narrative": {
+        "role": "info",
+        "point": "Introduce puffer jacket #1 with tactile close-up and top-left SKU tag"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "6.73-10.87",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #9: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "10.87-12.07",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #10: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "12.07-16.07",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #11: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "16.07-21.57",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #12: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "21.57-24.83",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #13: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "24.83-27.23",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Chapter 2 intro shot: creator holds puffer jacket #2 close to lens showing fabric loft (background softly blurred) before stepping back onto rug.",
+      "narrative": {
+        "role": "info",
+        "point": "Introduce puffer jacket #2 with tactile close-up and top-left SKU tag"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "27.23-28.00",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #15: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "28.00-29.87",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #16: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "29.87-35.13",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #17: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "35.13-42.90",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #18: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_019",
+      "time": "42.90-46.77",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #19: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_020",
+      "time": "46.77-48.70",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Chapter 3 intro shot: creator holds puffer jacket #3 close to lens showing fabric loft (background softly blurred) before stepping back onto rug.",
+      "narrative": {
+        "role": "info",
+        "point": "Introduce puffer jacket #3 with tactile close-up and top-left SKU tag"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_021",
+      "time": "48.70-51.60",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #21: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_022",
+      "time": "51.60-57.50",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #22: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_023",
+      "time": "57.50-62.23",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #23: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_024",
+      "time": "62.23-64.87",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #24: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_025",
+      "time": "64.87-66.57",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Chapter 4 intro shot: creator holds puffer jacket #4 close to lens showing fabric loft (background softly blurred) before stepping back onto rug.",
+      "narrative": {
+        "role": "info",
+        "point": "Introduce puffer jacket #4 with tactile close-up and top-left SKU tag"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_026",
+      "time": "66.57-68.77",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #26: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_027",
+      "time": "68.77-69.63",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #27: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_028",
+      "time": "69.63-73.10",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #28: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_029",
+      "time": "73.10-74.67",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #29: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_030",
+      "time": "74.67-84.97",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #30: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_031",
+      "time": "84.97-89.37",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #31: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    },
+    {
+      "id": "shot_032",
+      "time": "89.37-92.03",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real live-action 24p-timeline footage transcoded to 30fps by Douyin; genuine garment dressing physics, zippers/buttons/drawstrings manipulated by real hands, consistent room props."
+      ],
+      "description": "Step-by-step live dressing shot #32: layering inner knit/shirt, trousers/maxi skirt, puffer jacket, drawstring adjustment, scarf, and hat.",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate practical multi-way layering formula and proportion adjustment"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor apartment hallway / living room, daytime/evening controlled indoor light",
+          "key_light": "frontal-top diffused indoor ceiling/softbox key light (~30-45 deg elevation)",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm (4000K-4300K)",
+          "lighting_setup": "Frontal softbox / diffused overhead key + natural white-wall bounce fill"
+        },
+        "grade": {
+          "color_grade": "Warm cozy cream aesthetic (居家奶油暖调) emphasizing soft down-jacket textures"
+        }
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "1 locked tripod setup framing cozy bedroom/hallway rug with decorative canvas poster on left wall and wooden doors behind",
+      "gear_guess": "24fps cinema-mode smartphone or mirrorless camera with shallow-DoF close-up focus pull when bringing garments to lens"
+    },
+    "lighting": {
+      "lighting_overall": "Warm, cozy frontal-right soft key light (~4200K) creating inviting at-home winter bedroom atmosphere"
+    },
+    "grade": {
+      "grade_overall": "Warm cream domestic grade (暖调居家奶油风): soft pastel pinks, milky whites, and warm wood tones"
+    },
+    "editing": {
+      "editing": "4.3s fast 7-cut result preview -> 4 structured product chapters with step-by-step dressing jump-cuts synchronized to 92%-continuous conversational voiceover (113 concise subtitle lines)"
+    },
+    "format": {
+      "format": "Immersive Step-by-Step Dressing Tutorial + Multi-Way Styling Haul (沉浸式一衣多搭口播教程)"
+    }
+  },
+  "story": {
+    "summary": "High-converting 92s immersive step-by-step styling tutorial ('一衣多搭') showing 4 basic winter puffer jackets styled 2 ways each without exposing legs, backed by continuous conversational voiceover.",
+    "hook": "0.0-4.3s rapid 7-outfit finished-result teaser montage (~0.61s/shot) under persistent banner 'pov：一个人在家研究羽绒服穿搭 都是不露腿的，暖暖过冬（一衣多搭版）', proving value upfront before tutorial starts.",
+    "highlights": [
+      "0.0-4.3s Results-first teaser montage shows 7 completed outfits in 4.3 seconds so viewers commit to watching the full 92-second breakdown.",
+      "Each of the 4 jacket chapters (#8 at 4.3s, #14 at 24.8s, #20 at 46.8s, #25 at 64.9s) opens with the creator walking close to the lens to show fabric puffiness out-of-focus -> stepping back to dress layer-by-layer, with subtle top-left SKU tag ('第一件 简若 货号1916').",
+      "Seamless outfit-bridging script: at 24.9s she keeps the exact inner base outfit from Jacket 1 and swaps directly into Jacket 2 (black puffer), proving 'universal inner base' utility while driving a 48.1% save rate.",
+      "92% voiceover density (113 conversational subtitle lines, zero loud competing music) creates intimate bestie-in-bedroom trust ideal for e-commerce conversion."
+    ]
+  },
+  "cast": {
+    "style": "Live-action 24p-cadence warm indoor lifestyle videography, natural down-jacket loft and knitwear textures, soft diffused domestic lighting.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "@阿lin拯救花 (Home Styling Creator)",
+        "kind": "person",
+        "look": "Young woman in 20s, medium-length dark hair with bangs, friendly smile, starts in white camisole + black shorts + plush slippers and layers 4 puffer jackets into 8 non-leg-exposing winter outfits",
+        "role": "Presenter / stylist",
+        "voice": "Warm, brisk, conversational female voiceover (92% duration)",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Cozy apartment dressing area with cream rug, sofa edge on left, English fabric wall poster, and warm wood hallway doors",
+        "when": "Indoor warm lighting",
+        "look": "Lived-in, relatable, tidy apartment aesthetic",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "4 Puffer Jackets (Pink #1916, Black Puff #1988, Long White Puffer, Pastel Blue Puffer) + scarves, hats, bags",
+        "note": "Each jacket styled 2 ways without exposing bare legs",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {
+        "id": "text_002",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_005",
+        "kind": ""
+      },
+      {
+        "id": "text_006",
+        "kind": ""
+      },
+      {
+        "id": "text_007",
+        "kind": ""
+      },
+      {
+        "id": "text_008",
+        "kind": ""
+      },
+      {
+        "id": "text_009",
+        "kind": ""
+      },
+      {
+        "id": "text_010",
+        "kind": ""
+      },
+      {
+        "id": "text_011",
+        "kind": ""
+      },
+      {
+        "id": "text_012",
+        "kind": ""
+      },
+      {
+        "id": "text_013",
+        "kind": ""
+      },
+      {
+        "id": "text_014",
+        "kind": ""
+      },
+      {
+        "id": "text_015",
+        "kind": ""
+      },
+      {
+        "id": "text_016",
+        "kind": ""
+      },
+      {
+        "id": "text_020",
+        "kind": ""
+      },
+      {
+        "id": "text_021",
+        "kind": ""
+      },
+      {
+        "id": "text_023",
+        "kind": ""
+      },
+      {
+        "id": "text_026",
+        "kind": ""
+      },
+      {
+        "id": "text_027",
+        "kind": ""
+      },
+      {
+        "id": "text_028",
+        "kind": ""
+      },
+      {
+        "id": "text_029",
+        "kind": ""
+      },
+      {
+        "id": "text_030",
+        "kind": ""
+      },
+      {
+        "id": "text_032",
+        "kind": ""
+      },
+      {
+        "id": "text_034",
+        "kind": ""
+      },
+      {
+        "id": "text_036",
+        "kind": ""
+      },
+      {
+        "id": "text_037",
+        "kind": ""
+      },
+      {
+        "id": "text_039",
+        "kind": ""
+      },
+      {
+        "id": "text_040",
+        "kind": ""
+      },
+      {
+        "id": "text_041",
+        "kind": ""
+      },
+      {
+        "id": "text_042",
+        "kind": ""
+      },
+      {
+        "id": "text_045",
+        "kind": ""
+      },
+      {
+        "id": "text_046",
+        "kind": ""
+      },
+      {
+        "id": "text_049",
+        "kind": ""
+      },
+      {
+        "id": "text_050",
+        "kind": ""
+      },
+      {
+        "id": "text_052",
+        "kind": ""
+      },
+      {
+        "id": "text_054",
+        "kind": ""
+      },
+      {
+        "id": "text_056",
+        "kind": ""
+      },
+      {
+        "id": "text_057",
+        "kind": ""
+      },
+      {
+        "id": "text_059",
+        "kind": ""
+      },
+      {
+        "id": "text_062",
+        "kind": ""
+      },
+      {
+        "id": "text_063",
+        "kind": ""
+      },
+      {
+        "id": "text_064",
+        "kind": ""
+      },
+      {
+        "id": "text_061",
+        "kind": ""
+      },
+      {
+        "id": "text_065",
+        "kind": ""
+      },
+      {
+        "id": "text_066",
+        "kind": ""
+      },
+      {
+        "id": "text_067",
+        "kind": ""
+      },
+      {
+        "id": "text_068",
+        "kind": ""
+      },
+      {
+        "id": "text_069",
+        "kind": ""
+      },
+      {
+        "id": "text_072",
+        "kind": ""
+      },
+      {
+        "id": "text_074",
+        "kind": ""
+      },
+      {
+        "id": "text_077",
+        "kind": ""
+      },
+      {
+        "id": "text_081",
+        "kind": ""
+      },
+      {
+        "id": "text_084",
+        "kind": ""
+      },
+      {
+        "id": "text_089",
+        "kind": ""
+      },
+      {
+        "id": "text_091",
+        "kind": ""
+      },
+      {
+        "id": "text_093",
+        "kind": ""
+      },
+      {
+        "id": "text_099",
+        "kind": ""
+      },
+      {
+        "id": "text_100",
+        "kind": ""
+      },
+      {
+        "id": "text_101",
+        "kind": ""
+      },
+      {
+        "id": "text_104",
+        "kind": ""
+      },
+      {
+        "id": "text_105",
+        "kind": ""
+      },
+      {
+        "id": "text_107",
+        "kind": ""
+      },
+      {
+        "id": "text_108",
+        "kind": ""
+      },
+      {
+        "id": "text_110",
+        "kind": ""
+      },
+      {
+        "id": "text_112",
+        "kind": ""
+      },
+      {
+        "id": "text_113",
+        "kind": ""
+      },
+      {
+        "id": "text_114",
+        "kind": ""
+      },
+      {
+        "id": "text_115",
+        "kind": ""
+      },
+      {
+        "id": "text_116",
+        "kind": ""
+      },
+      {
+        "id": "text_118",
+        "kind": ""
+      },
+      {
+        "id": "text_120",
+        "kind": ""
+      },
+      {
+        "id": "text_125",
+        "kind": ""
+      },
+      {
+        "id": "text_124",
+        "kind": ""
+      },
+      {
+        "id": "text_127",
+        "kind": ""
+      },
+      {
+        "id": "text_129",
+        "kind": ""
+      },
+      {
+        "id": "text_130",
+        "kind": ""
+      },
+      {
+        "id": "text_131",
+        "kind": ""
+      },
+      {
+        "id": "text_132",
+        "kind": ""
+      },
+      {
+        "id": "text_134",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

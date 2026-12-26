@@ -1,0 +1,91 @@
+{
+  "text": [
+    {
+      "id": "text_003",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 0.4,
+      "t1": 4.1,
+      "text": "当我意识到过了25岁/就得穿点显贵的",
+      "lines": [
+        "当我意识到过了25岁",
+        "就得穿点显贵的"
+      ],
+      "bbox": [
+        0.1722,
+        0.5086,
+        0.6375,
+        0.0938
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f9fcfd",
+        "stroke_name": "black",
+        "stroke": "#252625",
+        "stroke_ratio": 0.011,
+        "box": true,
+        "box_name": "grey",
+        "box_color": "#b2aba9",
+        "weight": 0.136
+      },
+      "style_zh": "white text, black outline, grey box, line height 4.5% (about 86px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 4.1,
+      "t1": 10.5,
+      "text": "165/100",
+      "lines": [
+        "165/100"
+      ],
+      "bbox": [
+        0.7042,
+        0.3359,
+        0.1597,
+        0.0258
+      ],
+      "style": {
+        "fill_name": "white",
+        "fill": "#f8fbfa",
+        "weight": 0.116
+      },
+      "style_zh": "white text, line height 2.6% (about 50px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 3.01,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    }
+  ]
+}

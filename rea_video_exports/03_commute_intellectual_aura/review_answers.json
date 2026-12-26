@@ -1,0 +1,1294 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-2.37",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 1 studio full-body shot #1: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "hook",
+        "point": "Look 1 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "2.37-3.10",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 1 studio full-body shot #2: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "hook",
+        "point": "Look 1 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "3.10-3.83",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 1 studio full-body shot #3: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 1 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_004",
+      "time": "3.83-4.50",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 1 studio full-body shot #4: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 1 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "4.50-6.80",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 1 studio full-body shot #5: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 1 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "6.80-7.97",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 1 studio full-body shot #6: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 1 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "7.97-10.10",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 2 studio full-body shot #7: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 2 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_008",
+      "time": "10.10-15.20",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 2 studio full-body shot #8: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 2 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "15.20-16.43",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 2 studio full-body shot #9: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 2 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "16.43-21.53",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 3 studio full-body shot #10: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 3 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_011",
+      "time": "21.53-22.93",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 3 studio full-body shot #11: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 3 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "22.93-24.00",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 3 studio full-body shot #12: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 3 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "24.00-25.10",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 4 studio full-body shot #13: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 4 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_014",
+      "time": "25.10-25.90",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 4 studio full-body shot #14: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 4 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_015",
+      "time": "25.90-27.97",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 4 studio full-body shot #15: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 4 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_016",
+      "time": "27.97-30.63",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 4 studio full-body shot #16: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 4 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    },
+    {
+      "id": "shot_017",
+      "time": "30.63-31.97",
+      "label_probs": {
+        "live_action": 0.98,
+        "ai_video": 0.02
+      },
+      "image_source": "photo",
+      "evidence": [
+        "Real human motion, complex hair-flip physics without morphing, consistent walnut desk reflections and fabric drape."
+      ],
+      "description": "Look 4 studio full-body shot #17: model demonstrating tailored grey/cream office outfit via layering, hair-flip turn, or runway stride.",
+      "narrative": {
+        "role": "proof",
+        "point": "Look 4 progressive layering and dynamic movement showcase"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "",
+        "video_prompt": "",
+        "video_prompt_en": "",
+        "motion_prompt": "",
+        "motion_prompt_en": ""
+      },
+      "performance": {
+        "who": "",
+        "emotion": "",
+        "intensity": "",
+        "face": "",
+        "body": "",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "aspects": {
+        "framing": {
+          "shot_size": "full shot",
+          "camera_angle": "slightly low angle (waist-to-chest height, ~100-115cm) to elongate leg proportions",
+          "composition": "centered vertical 9:16 framing, doorframes acting as natural frame-within-frame leading lines, ~12% headroom and ~8% footroom"
+        },
+        "camera": {
+          "camera_support": "locked tripod",
+          "lens": "smartphone main rear wide camera (24-26mm equivalent)",
+          "speed": "normal 1x speed (30fps)"
+        },
+        "lighting": {
+          "location": "indoor minimalist boutique studio, controlled studio lighting",
+          "key_light": "large studio softbox front-left 45 deg + two recessed ceiling downlights",
+          "light_quality": "soft diffused light with gentle shadow falloff on wall",
+          "fill_light": "ambient bounce off white/beige hallway walls keeping shadow detail open",
+          "rim_light": "subtle overhead ceiling fixture separation on hair",
+          "catchlight": "small soft dot/panel catchlight",
+          "practicals": "overhead pendant/recessed ceiling light",
+          "color_temp": "warm-neutral (4000K-4800K)",
+          "lighting_setup": "Directional front-left softbox key + recessed ceiling accent spots (sculptural editorial contrast)"
+        },
+        "grade": {
+          "color_grade": "Desaturated 'Intellectual Grey' (高级灰) editorial grade with deep rich blacks and warm wood/skin accents"
+        }
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "1 locked studio tripod setup at waist height (~100cm), full-body vertical framing with runway depth for walking toward lens",
+      "gear_guess": "Mirrorless camera or flagship smartphone 1x/2x lens on heavy studio tripod"
+    },
+    "lighting": {
+      "lighting_overall": "Directional studio softbox key from front-left + 2 warm recessed ceiling practical spotlights creating sculptural shadow contrast and glossy hair highlights"
+    },
+    "grade": {
+      "grade_overall": "Low-saturation 'Intellectual Grey' (高级灰/淡人风) editorial grade: cool-grey micro-cement wall balanced against warm olive carpet and rich walnut console"
+    },
+    "editing": {
+      "editing": "106 BPM groove-driven multi-angle movement cuts within a single locked frame (0.7s-2.3s dynamic action cuts per pose/turn)"
+    },
+    "format": {
+      "format": "Editorial Studio Runway & Progressive Layering Showcase (高智感轻熟多角度展示)"
+    }
+  },
+  "story": {
+    "summary": "Boutique-grade 25-29 intellectual office commute (体制内高智感) showcase presenting 4 grey-palette looks across 32s (8.0s per look) with progressive layering and runway motion.",
+    "hook": "0.0-2.4s opens directly in minimalist micro-cement studio on Look 1 base layer (fitted cream top + charcoal skirt) before jump-cutting into oversized blazer + boots + dynamic hair flip at 2.4s.",
+    "highlights": [
+      "Strict 8-second chapter rhythm per outfit (Look 1: 0-8s, Look 2: 8-16.4s, Look 3: 16.4-24s, Look 4: 24-32s) labeled cleanly at top-left ('look1'..'look4').",
+      "Within each 8s look: starts with inner base layer -> jump-cuts outer blazer/jacket/scarf on -> 360-degree hair-flip back/side turn -> confident runway walk toward camera.",
+      "Studio set geometry hack: horizontal mid-century wood console desk sits directly behind hips/mid-thigh, visually extending leg length, paired with moody soft directional key light and 106 BPM R&B track."
+    ]
+  },
+  "cast": {
+    "style": "Live-action boutique studio fashion film, crisp suiting/wool textures, directional softbox + ceiling spotlight contrast, subtle top vignette.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "@一桶江山 (Intellectual Mature Model)",
+        "kind": "person",
+        "look": "Tall slender woman (25-29 vibe) with voluminous long black hair, sharp confident aura, modeling 4 grey/cream tailored office outfits",
+        "role": "Model",
+        "voice": "none (106 BPM sung vocal BGM)",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Minimalist fashion studio with grey micro-cement wall, walnut console desk, and olive-tan carpet",
+        "when": "Controlled studio lighting",
+        "look": "High-end quiet-luxury showroom aesthetic",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Structured blazers, handbags, slouchy boots, pointed heels, sunglasses",
+        "note": "Added progressively mid-look to show layering versatility",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": ""
+      },
+      {
+        "id": "text_003",
+        "kind": ""
+      },
+      {
+        "id": "text_004",
+        "kind": ""
+      },
+      {
+        "id": "text_002",
+        "kind": ""
+      }
+    ],
+    "missed": []
+  }
+}

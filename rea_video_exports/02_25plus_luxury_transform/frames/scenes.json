@@ -1,0 +1,69 @@
+{
+  "video": "02_25plus_luxury_transform.mp4",
+  "every": 0.25,
+  "track_format": "t cx cy spread cover",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "shot": 1,
+      "start": 0.0,
+      "end": 0.13,
+      "frames": {
+        "start": "frames/scene_01_start.jpg",
+        "mid": "frames/scene_01_mid.jpg",
+        "end": "frames/scene_01_end.jpg",
+        "layer": "frames/scene_01_layer.png"
+      },
+      "measure": {
+        "ground": "#ffffff",
+        "glow": {
+          "colour": "#695748",
+          "centre": [
+            0.501,
+            0.496
+          ],
+          "radius": 0.533
+        },
+        "cover": 0.2133,
+        "colours": [
+          {
+            "hex": "#67574b",
+            "share": 0.43
+          },
+          {
+            "hex": "#918075",
+            "share": 0.28
+          },
+          {
+            "hex": "#1f1d22",
+            "share": 0.28
+          }
+        ],
+        "box": [
+          0.008,
+          0.132,
+          0.992,
+          0.87
+        ],
+        "centre": [
+          0.504,
+          0.539
+        ],
+        "pieces": 207,
+        "piece_area": 7e-06
+      },
+      "points": "frames/points/scene_01.json",
+      "track": [
+        [
+          0.0,
+          0.511,
+          0.54,
+          0.31,
+          0.2173
+        ]
+      ],
+      "motion": {},
+      "enter": "cut"
+    }
+  ]
+}
