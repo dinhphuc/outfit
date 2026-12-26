@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Thống Kê Thời Trang Nữ 20–29 (Douyin & rea-video)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --content: #f1f5f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --card-border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --placeholder: #94a3b8;
+      --primary: #4f46e5;
+      --primary-foreground: #ffffff;
+      --secondary: #e0e7ff;
+      --secondary-foreground: #3730a3;
+      --success: #059669;
+      --warning: #d97706;
+    }
+    html.dark {
+      --background: #0b1120;
+      --content: #111827;
+      --card: #1e293b;
+      --border: #334155;
+      --card-border: #334155;
+      --foreground: #f8fafc;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --primary: #6366f1;
+      --primary-foreground: #ffffff;
+      --secondary: #312e81;
+      --secondary-foreground: #e0e7ff;
+      --success: #10b981;
+      --warning: #f59e0b;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 transition-colors">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-4 shadow-sm">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+            <span>Douyin Jingxuan Survey (35+ Videos)</span>
+            <span>•</span>
+            <span>rea-video Shot-by-Shot Forensics</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">
+            Dashboard Tổng Hợp Xu Hướng & Kỹ Thuật Sản Xuất Video Thời Trang Nữ (20–29 Tuổi)
+          </h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            Bấm chuyển tab để xem biểu đồ chỉ số, phát trực tiếp 4 video mẫu kèm bảng phân cảnh <code>storyboard.jpg</code>, 7 ngách nhỏ, kho kịch bản & 25 case studies thực tế.
+          </p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="document.documentElement.classList.toggle('dark')"
+                  class="px-3 py-2 rounded-lg text-xs font-semibold bg-[var(--content)] border border-[var(--border)] hover:opacity-80">
+            🌗 Đổi Giao Diện Sáng/Tối
+          </button>
+          <a href="https://drive.google.com/drive/folders/1D6Tm9e5QLNLXv96JCmaArVkXSkM6sKyI" target="_blank" rel="noopener"
+             class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90">
+            📁 Mở Google Drive (NotebookLM)
+          </a>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3.5 space-y-1">
+          <div class="text-xs text-[var(--muted-foreground)]">Quy mô khảo sát & Đỉnh Viral</div>
+          <div class="text-lg sm:text-2xl font-bold tabular-nums">35+ Videos · 1.02M ♥</div>
+          <div class="text-xs text-[var(--muted-foreground)]">6 nhóm từ khóa cốt lõi nữ 20–29</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3.5 space-y-1">
+          <div class="text-xs text-[var(--muted-foreground)]">Tỷ lệ Lưu / Tim (Chỉ số vàng)</div>
+          <div class="text-lg sm:text-2xl font-bold tabular-nums text-[var(--success)]">38.5% – 51.3%</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Chỉ số quyết định đề xuất dài hạn</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3.5 space-y-1">
+          <div class="text-xs text-[var(--muted-foreground)]">Định luật "Điểm rơi Beat Drop"</div>
+          <div class="text-lg sm:text-2xl font-bold tabular-nums text-[var(--warning)]">4.07s – 4.33s</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Frame @122–@129 trùng khớp 3/4 mẫu</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3.5 space-y-1">
+          <div class="text-xs text-[var(--muted-foreground)]">Hệ thống hóa khai thác</div>
+          <div class="text-lg sm:text-2xl font-bold tabular-nums text-[var(--primary)]">4 Styles · 7 Ngách</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Kèm video mẫu, storyboard & report</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Tabs -->
+    <nav class="flex items-center gap-2 overflow-x-auto whitespace-nowrap pb-1 border-b border-[var(--border)]">
+      <button data-tab="overview" class="tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">
+        1. Tổng Quan & Quy Luật Hậu Trường
+      </button>
+      <button data-tab="styles" class="tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-b-0 border-[var(--card-border)]">
+        2. Xem 4 Video Mẫu & Phân Tích rea-video
+      </button>
+      <button data-tab="niches" class="tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-b-0 border-[var(--card-border)]">
+        3. 7 Ngách Nhỏ Tiềm Năng
+      </button>
+      <button data-tab="scripts" class="tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-b-0 border-[var(--card-border)]">
+        4. Kịch Bản, Hook & Checklist QC
+      </button>
+      <button data-tab="cases" class="tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-b-0 border-[var(--card-border)]">
+        5. Thống Kê 25 Case Studies Douyin
+      </button>
+    </nav>
+
+    <!-- TAB 1: OVERVIEW -->
+    <section id="panel-overview" class="tab-panel space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-bold">Tỷ Lệ Lưu (收藏) & Chia Sẻ (转发) So Với Lượt Tim</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Các video nổ view mạnh nhất biến nội dung thành "tủ đồ tra cứu" (Save 38%–51%) hoặc chạm tâm lý tuổi 25+ (Share 58.6%).</p>
+          <div class="space-y-3 pt-1" id="save-ratio-bars"></div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-bold">Ma Trận Nhịp Cắt (Cuts/phút) & BPM Theo Mục Tiêu Kinh Doanh</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Đo chính xác từ 4 video mẫu bằng <code>rea-video</code>: nhịp cắt nhanh để kéo kênh, nhịp vừa & thoại liên tục để bán hàng.</p>
+          <div class="space-y-3 pt-1" id="pacing-bars"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- 9:16 Screen Map -->
+        <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-bold">Bản Đồ Vùng Chữ Chuẩn Pixel (1080×1920)</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Bấm vào từng khu vực trên khung điện thoại 9:16 để xem thông số OCR/ASS:</p>
+          <div class="flex flex-col sm:flex-row items-center gap-4 pt-1">
+            <div class="w-48 h-80 rounded-2xl border-2 border-[var(--foreground)] bg-[var(--content)] p-2.5 flex flex-col justify-between shrink-0">
+              <button onclick="showZone('chapter')" class="text-left px-2 py-1 rounded border border-dashed border-[var(--primary)] bg-[var(--card)] text-xs font-serif font-bold">look1 / 第一件 (88px)</button>
+              <button onclick="showZone('pov')" class="text-center px-2 py-1 rounded border border-dashed border-[var(--warning)] bg-[var(--card)] text-xs font-semibold">POV Banner 0–4.3s</button>
+              <div class="flex items-center justify-between gap-1">
+                <button onclick="showZone('hook')" class="flex-1 text-center px-2 py-2 rounded bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-bold">Chữ Hook 0–4.1s<br/>(72px–86px)</button>
+                <button onclick="showZone('spec')" class="px-1.5 py-1 rounded border border-dashed border-[var(--muted-foreground)] bg-[var(--card)] text-xs font-mono">165/100<br/>(50px)</button>
+              </div>
+              <button onclick="showZone('console')" class="w-full py-1 text-center border-t-2 border-dashed border-[var(--success)] text-xs text-[var(--success)] font-medium">── Kệ ngang đùi + Tripod 105cm ──</button>
+              <button onclick="showZone('sub')" class="w-full text-center px-2 py-1.5 rounded border border-dashed border-[var(--foreground)] bg-[var(--card)] text-xs font-medium">Phụ đề thoại y=73% (58px)</button>
+            </div>
+            <div class="flex-1 bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-4 space-y-2 w-full">
+              <div class="text-xs font-semibold uppercase text-[var(--primary)]" id="zone-tag">Vùng Trung Tâm (0.00s – 4.07s)</div>
+              <div class="text-sm font-bold" id="zone-title">Chữ Hook Mở Đầu: Cao 72px – 86px (3.8% – 4.5%)</div>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed" id="zone-desc">Chữ trắng in đậm, viền đen 2–3px. Chỉ xuất hiện đúng từ 0.0s đến 4.07s (Frame @121). Ngay khi nhạc drop ở giây 4.07s, phải tắt sạch chữ giữa màn hình để mắt người xem tập trung 100% vào trang phục.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 Secrets -->
+        <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+          <h2 class="text-base font-bold">5 Quy Luật "Bí Mật Hậu Trường" Phát Hiện Qua `rea-video`</h2>
+          <div class="space-y-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+              <div class="text-sm font-bold">1. Định luật "Điểm rơi 4.1 Giây" (Frame @122)</div>
+              <p class="text-[var(--muted-foreground)]">Cả 3/4 video mẫu triệu view đều đặt cú chuyển cảnh chính ở đúng <strong>4.07s – 4.33s</strong> — khớp chính xác thời gian đọc hết 2 dòng chữ Hook trước khi nhạc drop.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+              <div class="text-sm font-bold">2. Nhúng 4 Frame (0.13s) Poster Tạp Chí Ngay Giây 0.00</div>
+              <p class="text-[var(--muted-foreground)]">Mẫu 02 nhúng đúng 4 frame tĩnh ghép 7 hình cắt nền kiểu tạp chí ở đầu video: người xem lướt feed không thấy chớp hình, nhưng Douyin tự lấy Frame @0 làm ảnh bìa CTR cao.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+              <div class="text-sm font-bold">3. Ánh Sáng Phẳng-Mềm (1.2:1 – 2.1:1) & Tường Hắt Sáng</div>
+              <p class="text-[var(--muted-foreground)]">Chênh sáng tối chỉ 0.3–1.1 stops nhờ đèn softbox/cửa sổ đánh trực diện kết hợp hai bức tường hành lang trắng kem hắt sáng tự nhiên, làm nổi rõ chất liệu vải.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+              <div class="text-sm font-bold">4. Tách Bạch "Video Kéo Kênh" & "Video Ra Đơn"</div>
+              <p class="text-[var(--muted-foreground)]">Video kéo lưu lượng cắt 0.45–0.58s/bộ @ 128–136 BPM không thoại. Video chốt đơn (Mẫu 04) tắt hẳn nhạc nền, phủ 92.2% giọng bạn thân + đưa vải sát ống kính xóa phông.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+              <div class="text-sm font-bold">5. Bước Ngoặt Tâm Lý Tuổi 25+</div>
+              <p class="text-[var(--muted-foreground)]">20–24 tuổi chuộng mặc nhanh ca sáng (#早八穿搭) màu pastel; 25–29 tuổi từ bỏ gu ngây thơ (#当我放弃幼态审美后), ưu tiên Khinh thục, Cao trí cảm, Khử mùi đi làm (#去班味) & 1 áo mặc nhiều kiểu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: 4 VIDEO STYLES + LIVE PLAYER & STORYBOARD -->
+    <section id="panel-styles" class="tab-panel hidden space-y-4">
+      <div class="flex flex-wrap gap-2" id="style-selector"></div>
+      <div id="style-detail-container"></div>
+    </section>
+
+    <!-- TAB 3: 7 NICHES -->
+    <section id="panel-niches" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-base font-bold">7 Ngách Nhỏ (Sub-Niches) Tiềm Năng Cho Nữ 20–29 Tuổi</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Lọc theo độ tuổi mục tiêu hoặc nhóm nỗi đau khách hàng:</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button data-filter="all" class="niche-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">Tất cả (7)</button>
+          <button data-filter="20-24" class="niche-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--content)] border border-[var(--card-border)]">20–24 Trẻ trung</button>
+          <button data-filter="25-29" class="niche-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--content)] border border-[var(--card-border)]">25–29 Công sở & Giá cao</button>
+          <button data-filter="body" class="niche-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--content)] border border-[var(--card-border)]">Giải cứu vóc dáng & Thực dụng</button>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="niche-grid"></div>
+    </section>
+
+    <!-- TAB 4: SCRIPTS & QC -->
+    <section id="panel-scripts" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-bold">6 Công Thức Hook 3 Giây Đầu (Bấm để Copy)</h2>
+            <span id="copy-toast" class="text-xs font-bold text-[var(--success)] opacity-0 transition">Đã copy vào clipboard!</span>
+          </div>
+          <div class="space-y-2.5" id="hooks-list"></div>
+        </div>
+        <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-bold">Checklist QC 7 Điểm Trước Khi Đăng</h2>
+            <span id="qc-score" class="px-3 py-1 rounded-full text-xs font-bold bg-[var(--secondary)] text-[var(--secondary-foreground)]">0 / 7 đạt</span>
+          </div>
+          <div class="space-y-2" id="qc-list"></div>
+        </div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3">
+        <h2 class="text-base font-bold">4 Kịch Bản Khung Chi Tiết Từng Giây</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="master-scripts"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: 25 CASE STUDIES -->
+    <section id="panel-cases" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold">Bảng Thống Kê 25 Video Thịnh Hành Thực Tế Trên Douyin</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Gõ tìm kiếm kênh, hashtag, từ khóa hoặc lọc theo phân nhóm:</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="case-search" type="text" placeholder="Tìm kênh, hashtag, công thức..."
+                   class="px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] w-56" />
+            <select id="case-group" class="px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)]">
+              <option value="all">Tất cả nhóm (25)</option>
+              <option value="A">Nhóm A: Lookbook Nhịp Nhanh & 1m55</option>
+              <option value="B">Nhóm B: Tutorial & 1 Món Phối Nhiều Kiểu</option>
+              <option value="C">Nhóm C: 25–29 Công Sở / Khinh Thục / Cao Trí Cảm</option>
+              <option value="D">Nhóm D: Giải Cứu Vóc Dáng Quả Lê / Đùi To</option>
+            </select>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2.5 px-2">#</th>
+                <th class="py-2.5 px-2">Kênh Douyin</th>
+                <th class="py-2.5 px-2">Nhóm</th>
+                <th class="py-2.5 px-2">Thời lượng</th>
+                <th class="py-2.5 px-2">Tương tác</th>
+                <th class="py-2.5 px-2">Caption, Hashtag & Cơ chế Viral</th>
+              </tr>
+            </thead>
+            <tbody id="case-tbody" class="divide-y divide-[var(--card-border)]"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const saveRatios = [
+      { label: "@一点都不甜 (13s · Hàn Quốc Thu Đông)", metric: "51.3% Lưu (17.3w / 33.7w ♥)", pct: 51.3, kind: "save" },
+      { label: "@阿lin拯救花 (92s · Immersive 1 áo nhiều kiểu)", metric: "48.1% Lưu (14.1w / 29.3w ♥)", pct: 48.1, kind: "save" },
+      { label: "@158的面条 (24s · 49 bộ Beat-Sync)", metric: "45.5% Lưu (36.5w / 80.3w ♥)", pct: 45.5, kind: "save" },
+      { label: "@郭一一 (10.5s · Biến hình 25+显贵)", metric: "38.5% Lưu (2.0w / 5.1w ♥)", pct: 38.5, kind: "save" },
+      { label: "@佳荔🍊 (4m35s · Bạn thân thử đồ 轻熟)", metric: "37.5% Lưu (3.9w / 10.4w ♥)", pct: 37.5, kind: "save" },
+      { label: "@一曼IFMR (8s · Từ bỏ gu ngây thơ 25+)", metric: "58.6% Share (1.7w / 2.9w ♥)", pct: 58.6, kind: "share" }
+    ];
+
+    const pacingData = [
+      { name: "Mẫu 01: Beat-Sync 49 Bộ (@158的面条)", cpm: 79.2, shot: "0.45s/bộ", bpm: "128 BPM · 0% thoại", goal: "Kéo View & Lượt Lưu Khủng (45.5%)" },
+      { name: "Mẫu 02: Biến Hình 25+ (@郭一一)", cpm: 68.6, shot: "0.58s/bộ", bpm: "136 BPM + Ding 3.0s", goal: "Viral + Share & Thảo luận tuổi 25+" },
+      { name: "Mẫu 03: Boutique Cao Trí Cảm (@一桶江山)", cpm: 30.0, shot: "8.0s/Look", bpm: "106 BPM R&B (-8.7dB)", goal: "Định vị Local Brand Giá Cao (High AOV)" },
+      { name: "Mẫu 04: Immersive Khẩu Bố (@阿lin拯救花)", cpm: 20.2, shot: "2.97s/shot", bpm: "92.2% Thoại · 0% Nhạc", goal: "Chốt Đơn Giỏ Hàng + 48.1% Lưu" }
+    ];
+
+    const zoneInfo = {
+      hook: { tag: "Vùng Trung Tâm (0.00s – 4.07s)", title: "Chữ Hook Mở Đầu: Cao 72px – 86px (3.8% – 4.5%)", desc: "Chữ trắng in đậm, viền đen 2–3px. Chỉ xuất hiện trong 4.07 giây đầu. Ngay khi nhạc drop ở Frame @122 (4.07s), phải tắt hoàn toàn để nhường 100% không gian cho trang phục." },
+      chapter: { tag: "Góc Trên Bên Trái (x=10%, y=7%–10%)", title: "Nhãn Phân Chương / Mã Hàng: Cao 87px – 92px", desc: "Font Serif trắng/xám thanh lịch ('look1'..'look4') cho video Boutique công sở cao cấp, hoặc ghim 'Mẫu 1 | Tên SP (Mã 1916)' cho video bán hàng." },
+      pov: { tag: "1/3 Trên Đỉnh Màn Hình (y=12%, 0.00s – 4.33s)", title: "Banner POV Nêu Nỗi Đau Trong Đoạn Teaser Nhá Hàng", desc: "Đặt cố định ở trên đầu trong lúc bên dưới chạy nhanh 7 bộ đồ kết quả (0.6s/bộ), giúp người xem hiểu ngay lợi ích trước khi xem 90s hướng dẫn." },
+      spec: { tag: "Mép Tường Bên Phải (x=82%, y=28%, 4.10s – Hết)", title: "Watermark Chỉ Số Cơ Thể: Cao 50px (2.6%)", desc: "Ghi gọn '165/100' hoặc '1m58 - 47kg' màu trắng mảnh, không nền, nằm gọn trên khoảng tường trống bên phải." },
+      console: { tag: "Bố Cục Không Gian & Máy Quay", title: "Tripod Cao 100–115cm + Đường Ngang Cắt Ngang Đùi", desc: "Ống kính đặt ngang thắt lưng, hơi ngước nhẹ +3°. Đặt kệ bàn gỗ cao 65–75cm phía sau cắt đúng ngang đùi trên giúp đôi chân dài thêm ~20%." },
+      sub: { tag: "1/3 Dưới Thấp (y=73%, Suốt Video Khẩu Bố)", title: "Phụ Đề Thoại Nhịp Nhanh: Cao 58px (3.0%)", desc: "Đặt thấp dưới đầu gối để không che áo khoác hay đường eo. Nhịp thoại ~1.2 câu/giây (113 dòng/92s), đổi màu từ khóa theo giọng đọc." }
+    };
+
+    const videoStyles = [
+      {
+        badge: "Mẫu 01 · 80.3w Tim · 45.5% Lưu",
+        name: "Style 01: Lookbook Nhịp Nhanh Khớp Beat (卡点换装合集)",
+        creator: "@158的面条 · 24.23s · 1080×1920 30fps · 33 Shots (49 bộ)",
+        goal: "Kéo Traffic đỉnh phễu & ép tỷ lệ Lưu > 45%",
+        videoSrc: "./sample_videos/01_beat_sync_49_outfits.mp4",
+        storyboardSrc: "./rea_video_exports/01_beat_sync_49_outfits/storyboard.jpg",
+        reportHref: "./rea_video_exports/01_beat_sync_49_outfits/report.html",
+        pdfHref: "./rea_video_exports/01_beat_sync_49_outfits/report.pdf",
+        metrics: [
+          ["Nhịp cắt đo được", "79.2 cuts/phút (~0.45s/bộ sau giây 4.07)"],
+          ["Điểm rơi Beat Drop", "Frame @122 (4.067s) — chính xác 1 phách @ 128 BPM"],
+          ["Âm thanh", "128 BPM (F major), -11.2 dBFS, nhạc mồi từ 3.49s, 0% thoại"],
+          ["Ánh sáng & Màu", "Tỷ lệ sáng 2.1:1 (1.1 stops), ~5000K, tường hành lang hẹp hắt sáng"]
+        ],
+        timeline: [
+          { span: "0.00s – 4.07s (Frame 0–121)", role: "Hook Đồ Ngủ Ở Nhà", detail: "Quay cận trung cảnh mặc đồ ngủ hoa + đeo kính kẹp tóc gần gũi, chữ Hook 72px ở giữa, âm thanh tĩnh tạo chờ đợi." },
+          { span: "4.07s – 24.23s (Frame 122–726)", role: "Montage 49 Bộ Khớp Trống", detail: "Khóa cứng tripod cao ~105cm ở hành lang có 2 khung cửa gỗ làm đường dẫn dọc. Cắt cứng mỗi tiếng trống 1 bộ đồ, 0% chữ che màn hình." }
+        ],
+        sop: "Gom các bộ đồ dùng chung giày/quần quay nối tiếp để quay xong 35–49 bộ trong 90 phút. Khóa AE/AF trên điện thoại. Ghép ảnh bìa lưới 3×3."
+      },
+      {
+        badge: "Mẫu 02 · 5.1w Tim · 38.5% Lưu",
+        name: "Style 02: Biến Hình Thức Tỉnh Tuổi 25+ (25+显贵变装)",
+        creator: "@郭一一 · 10.50s · 1080×1920 30fps · 13 Shots",
+        goal: "Kích thích thảo luận, Chia sẻ & định vị nâng cấp tủ đồ tuổi 25–29",
+        videoSrc: "./sample_videos/02_25plus_luxury_transform.mp4",
+        storyboardSrc: "./rea_video_exports/02_25plus_luxury_transform/storyboard.jpg",
+        reportHref: "./rea_video_exports/02_25plus_luxury_transform/report.html",
+        pdfHref: "./rea_video_exports/02_25plus_luxury_transform/report.pdf",
+        metrics: [
+          ["Thủ thuật Ảnh bìa", "Frame @0–@3 (0.00–0.13s): Poster cắt nền tạp chí 7 dáng đứng"],
+          ["Điểm rơi Biến hình", "Frame @122 (4.067s) kèm tiếng Ding ở 3.0s & Rainbow Flare"],
+          ["Nhịp cắt & Âm thanh", "68.6 cuts/phút (0.58s đều đặn cho 11 bộ sau drop) · 136 BPM (C major)"],
+          ["Ánh sáng & Chữ", "High-key siêu phẳng 1.2:1 (0.3 stops) + tag '165/100' (50px)"]
+        ],
+        timeline: [
+          { span: "0.00s – 0.13s (4 Frames)", role: "Bìa Tạp Chí Nhúng", detail: "Poster 'Summer Luxurious Outfits' chèn đúng 4 frame đầu để Douyin tự bắt làm thumbnail sắc nét." },
+          { span: "0.13s – 4.07s (3.94s)", role: "Before Xuề Xòa + Thức Tỉnh", detail: "Áo phông trắng rộng + quần đen ở góc phòng thường, chữ Hook 86px 'Qua tuổi 25 phải mặc đồ đắt giá hơn', điểm SFX Ding lúc 3.0s." },
+          { span: "4.07s – 10.50s (6.43s)", role: "After 11 Bộ Sang Trọng", detail: "Đổi sang góc hành lang trắng sáng hơn, nháy flare cầu vồng nhẹ ở 4.07s rồi cắt 11 bộ thanh lịch đều đặn 0.58s/bộ." }
+        ],
+        sop: "Tạo độ chênh rõ rệt giữa cảnh Before (tóc buộc vội, góc phòng thường) và cảnh After (tóc uốn bồng bềnh, góc tường trắng sáng + túi xách hoàn chỉnh)."
+      },
+      {
+        badge: "Mẫu 03 · 3.5w Tim · Boutique AOV Cao",
+        name: "Style 03: Boutique Studio Công Sở Cao Trí Cảm (体制内高智感)",
+        creator: "@一桶江山 · 31.97s · 1080×1920 30fps · 17 Shots (4 Looks × 8.0s)",
+        goal: "Xây dựng hình ảnh Local Brand cao cấp & bán set đồ công sở giá trị cao",
+        videoSrc: "./sample_videos/03_commute_intellectual_aura.mp4",
+        storyboardSrc: "./rea_video_exports/03_commute_intellectual_aura/storyboard.jpg",
+        reportHref: "./rea_video_exports/03_commute_intellectual_aura/report.html",
+        pdfHref: "./rea_video_exports/03_commute_intellectual_aura/report.pdf",
+        metrics: [
+          ["Cấu trúc thời gian", "Chuẩn xác 8.0 giây / Look × 4 Looks = 32.0 giây (30.0 cuts/phút)"],
+          ["Bố cục Hack chân", "Kệ gỗ console đặt ngang đùi trên + tường xám micro-cement tối giản"],
+          ["Ánh sáng Studio", "Tỷ lệ 1.3:1 (0.4 stops), Softbox trái 45° + 2 đèn trần vàng 3500K"],
+          ["Âm thanh & Chữ", "Nhạc R&B/Pop 106 BPM (-8.7 dBFS) · Chữ 'look1..4' Serif 88px"]
+        ],
+        timeline: [
+          { span: "Nhịp A (0.0s – 2.2s mỗi Look)", role: "Lớp Nền Tôn Dáng", detail: "Mặc lớp áo ôm/sơ mi bên trong + chân váy/quần âu khoe tỷ lệ eo - hông." },
+          { span: "Nhịp B (2.2s – 3.5s)", role: "Jump-Cut Khoác Ngoài", detail: "Cắt nhảy khoác thêm Blazer / Áo dạ / Khăn choàng + cầm túi xách." },
+          { span: "Nhịp C (3.5s – 5.8s)", role: "Xoay 360° Hất Tóc", detail: "Xoay lưng và góc nghiêng kèm động tác hất tóc mạnh khoe phom lưng áo." },
+          { span: "Nhịp D (5.8s – 8.0s)", role: "Catwalk Về Ống Kính", detail: "Sải bước tự tin thẳng về phía camera (thêm kính râm ở Look cuối)." }
+        ],
+        sop: "Không chèn phụ đề hay sticker bán hàng rẻ tiền; giữ đúng nhịp 8 giây/bộ và bảng màu Xám chì - Kem sữa - Nâu gỗ - Đen."
+      },
+      {
+        badge: "Mẫu 04 · 29.3w Tim · 48.1% Lưu",
+        name: "Style 04: Immersive 1 Món Phối Nhiều Kiểu + Thoại Bạn Thân (沉浸式一衣多搭)",
+        creator: "@阿lin拯救花 · 92.03s · 1080×1920 (24p) · 32 Shots · 113 dòng thoại",
+        goal: "Chuyển đổi ra đơn trực tiếp (Giỏ hàng / Affiliate) & giữ chân > 90s",
+        videoSrc: "./sample_videos/04_immersive_one_piece_multi_wear.mp4",
+        storyboardSrc: "./rea_video_exports/04_immersive_one_piece_multi_wear/storyboard.jpg",
+        reportHref: "./rea_video_exports/04_immersive_one_piece_multi_wear/report.html",
+        pdfHref: "./rea_video_exports/04_immersive_one_piece_multi_wear/report.pdf",
+        metrics: [
+          ["Teaser Mở đầu", "0.00s – 4.33s: Nhá hàng nhanh 7 bộ hoàn chỉnh (0.61s/bộ) trước khi giảng"],
+          ["Mật độ Giọng nói", "Phủ 92.2% thời lượng (-11.0 dBFS), 0% nhạc nền, 113 câu phụ đề (58px)"],
+          ["Cấu trúc 4 Chương", "Mỗi áo ~20 giây (4.3s, 24.8s, 46.8s, 64.9s) × phối 2 phong cách"],
+          ["Ánh sáng & Màu", "Tỷ lệ 1.4:1 (0.4 stops), ấm 4000–4300K (居家奶油暖调)"]
+        ],
+        timeline: [
+          { span: "0.00s – 4.33s (Shots #1–#7)", role: "Teaser Kết Quả Trước", detail: "Chạy 7 set đồ hoàn thiện đẹp nhất dưới banner POV nêu nỗi đau để giữ chân người xem." },
+          { span: "2 Giây Đầu Mỗi Chương", role: "Cận Cảnh Chất Vải + Mã SP", detail: "Bước sát ống kính đưa áo làm mờ hậu cảnh khoe chất vải + hiện tag góc trái 'Mẫu 1 | Tên SP (Mã 1916)'." },
+          { span: "18 Giây Tiếp Theo Mỗi Chương", role: "Mặc Từng Lớp & Bắc Cầu Đồ", detail: "Mặc từng lớp trước cam; ở giây 24.9s giữ nguyên đồ lót trong của Áo 1 khoác luôn Áo 2 lên để chứng minh tính đa năng!" }
+        ],
+        sop: "Thu âm voiceover hậu kỳ liền mạch nhịp nhanh như bạn thân; hạ phụ đề xuống y=73% (58px) để không che áo."
+      }
+    ];
+
+    const niches = [
+      { group: "25-29", title: "1. Công sở 'Khử Mùi Đi Làm' (去班味通勤穿搭)", age: "23–27 tuổi", model: "Local Brand / Shop Công sở Trẻ", pain: "Sợ mặc sơ mi trắng - quần tây đen bị già hoặc giống đồng phục bảo hiểm; cần 8h sáng đi họp lịch sự, 6h chiều tan ca đi cafe vẫn thời thượng.", items: "Blazer suông nhẹ, sơ mi xanh pastel/kẻ sọc, cardigan dệt kim, quần jeans ống đứng tối màu, chân váy midi chữ A.", tags: ["#去班味的韩系秋冬通勤穿搭", "#一周穿搭不重样", "#早八打工人"], mix: "50% Lookbook 1 tuần đi làm + 30% Biến hình 25+ + 20% 1 món phối 5 ngày" },
+      { group: "25-29", title: "2. Khinh Thục & Cao Trí Cảm / Sang Trọng Kín Đáo (轻熟风 & 高智感)", age: "25–29 tuổi (Biên lợi nhuận cao nhất)", model: "Thương hiệu Thiết kế / Boutique Giá cao", pain: "Bước qua tuổi 25 muốn thoát mác sinh viên trẻ con (#当我放弃幼态审美后), xây dựng khí chất thông minh, đắt giá (显贵).", items: "Sơ mi lụa/satin, áo cổ lọ ôm vừa, quần âu ống rộng rủ, kính gọng mảnh, thắt lưng da mảnh, giày mũi nhọn.", tags: ["#轻熟风穿搭", "#高智感穿搭", "#显贵穿搭", "#姐感穿搭"], mix: "50% Boutique Runway 8s/Look + 30% Biến hình 25+ + 20% Tutorial chất liệu" },
+      { group: "25-29", title: "3. 'Đạm Nhân Phong' & Nữ Văn Phòng Chuẩn Mực (淡人风 & 体制内)", age: "24–29 tuổi", model: "Local Brand Tối giản / Stylist", pain: "Giáo viên, giảng viên, ngân hàng, cơ quan nhà nước cần trang phục kín đáo, bảng màu trung tính dịu mắt mặc bền nhiều năm.", items: "Tông yến mạch, trắng sữa, xám nhạt, nâu trà sữa; chất liệu linen, cotton, len mềm.", tags: ["#淡人风", "#体制内穿搭", "#松弛感穿搭", "#长期主义基础款"], mix: "40% Boutique Studio + 40% Immersive GRWM + 20% Tủ đồ con nhộng" },
+      { group: "body", title: "4. Tổ Hợp Nỗi Đau Vóc Dáng Á Đông (Nấm Lùn 1m55 + Quả Lê + Da Ngăm)", age: "20–29 tuổi (Dễ chốt đơn Affiliate nhất)", model: "KOC Affiliate / Shop Quần & Chân váy", pain: "Mua quần vừa mông thì hở eo, lộ đùi to và dìm chiều cao 1m50–1m58. Trung thành tuyệt đối với KOC cùng chỉ số test cam thường.", items: "Quần jeans/quần âu cạp cao ống suông rủ che háng chữ Y, chân váy chữ A, áo ngắn tỷ lệ 3:7.", tags: ["#梨形身材穿搭", "#小个子穿搭", "#黄皮穿搭", "#原相机无滤镜"], mix: "50% Test cam thường xoay 360° + 30% Lookbook 1m55 tốc độ cao + 20% Sửa lỗi mặc sai" },
+      { group: "body", title: "5. Tủ Đồ Con Nhộng & Chống Quần Áo Mặc 1 Lần (一衣多穿 / 拒绝次抛衣服)", age: "22–29 tuổi", model: "Shop Đồ Basic Chất lượng cao / Stylist", pain: "Tủ đồ chật cứng nhưng sáng nào cũng thấy không có gì mặc; chán mua đồ rẻ giặt 2 lần bai dão.", items: "Sơ mi trắng phom chuẩn, quần âu kem/đen, blazer/áo khoác cơ bản phối được 6–8 kiểu.", tags: ["#一衣多穿", "#拒绝次抛衣服", "#基础款穿搭", "#穿搭技巧"], mix: "50% Immersive 1 áo nhiều kiểu + 35% Tutorial thoát mác người qua đường + 15% Beat-Sync" },
+      { group: "body", title: "6. Phối Đồ Kín Chân / Chống Nắng & Máy Lạnh Vẫn Hack Dáng (不露腿穿搭)", age: "20–29 tuổi (Cực hợp Việt Nam)", model: "Shop Thời trang Ứng dụng / KOC", pain: "Đi xe máy sợ nắng đen chân, ngồi điều hòa văn phòng lạnh chân hoặc tự ti bắp chân to nhưng vẫn muốn tôn dáng.", items: "Quần ống rộng cạp cao, chân váy dài maxi/midi xếp ly phối layer, cardigan phom ngắn.", tags: ["#不露腿穿搭", "#显高显瘦", "#遮肉穿搭"], mix: "50% Immersive phối nhiều lớp + 50% Beat-Sync Lookbook" },
+      { group: "20-24", title: "7. Nàng Thơ Hàn Quốc & Đi Học / Thực Tập Ca Sáng (早八穿搭 & 韩剧女主)", age: "20–24 tuổi", model: "Shop Gen-Z Giá mềm / KOC Sinh viên", pain: "Ngân sách vừa phải, sáng dậy trễ chỉ có 5 phút thay đồ đi học/thực tập nhưng muốn xinh kiểu Hàn.", items: "Baby tee, sơ mi oversize khoác ngoài, cardigan màu pastel, quần jean ống rộng, giày Mary Jane.", tags: ["#早八穿搭", "#韩剧女主穿搭", "#韩系穿搭", "#闺蜜穿搭"], mix: "70% Beat-Sync Lookbook 20–40 bộ + 30% Rủ bạn thân mặc đồ đôi" }
+    ];
+
+    const hooks = [
+      { type: "1. Thức tỉnh cột mốc 25+", cn: "当我意识到，过了25岁就得穿点显贵的~", vi: "Khoảnh khắc nhận ra qua tuổi 25, thà ít đồ nhưng mặc lên phải sang!" },
+      { type: "2. Đối lập Meme (Hot Trend)", cn: "长相可以基础，但穿搭绝对不能基础！", vi: "Nhan sắc có thể bình thường, nhưng gu ăn mặc tuyệt đối không được tầm thường!" },
+      { type: "3. Gọi thẳng chỉ số cơ thể đau đớn", cn: "158/102斤黄皮梨形身材，今年秋冬决定穿得像个人！", vi: "1m55 - 52kg da ngăm đùi to, quyết tâm mùa này mặc sao cho ra dáng con người!" },
+      { type: "4. Chống lãng phí / Thực dụng", cn: "拒绝次抛衣服！一件基础款白衬衫的6种穿法", vi: "Tạm biệt quần áo mặc 1 lần rồi vứt! 1 chiếc sơ mi cơ bản cân cả tuần đi làm lẫn đi chơi." },
+      { type: "5. Linh hoạt khí chất", cn: "我就这样姐一天，妹一天～", vi: "Tuổi 25 của tôi: Hôm nay làm chị đẹp công sở, mai lại làm em gái ngọt ngào!" },
+      { type: "6. Con số áp đảo kéo Lưu", cn: "用49套穿搭开启我的秋日第一弹", vi: "30 bộ đồ không trùng lặp cho cả tháng đi làm không cần nghĩ sáng nay mặc gì!" }
+    ];
+
+    const qcItems = [
+      "Điểm rơi chuyển cảnh chính đã đặt đúng mốc 3.8s – 4.3s (Frame @122) chưa?",
+      "Đã khóa sáng & khóa nét (AE/AF Lock) để tường không nhấp nháy khi đổi màu áo chưa?",
+      "Tripod đã đặt ngang tầm 100–115cm (hơi ngước nhẹ kéo chân) chưa?",
+      "Ánh sáng đã đủ phẳng-mềm (1.2:1 – 2.1:1), không bị bóng đen gắt một bên mặt/ngực áo chưa?",
+      "Video nhạc nhanh đã tắt sạch chữ giữa màn hình sau giây 4.1s (hoặc video thoại hạ phụ đề 58px xuống y=73%) chưa?",
+      "Đã có ảnh bìa lưới 3×3 hoặc nhúng 4 frames (0.13s) poster cắt nền tạp chí ở giây 0.00 chưa?",
+      "Video đã có mật độ thông tin cao (10–49 bộ hoặc 6–8 công thức) để ép người xem bấm Lưu chưa?"
+    ];
+
+    const masterScripts = [
+      { title: "Kịch bản A: Biến Hình Tuổi 25+ (12–15s · Kéo Share & Viral)", steps: ["0.00–0.13s: Nhúng 4 frames Poster cắt nền 6 bộ đồ kiểu tạp chí.", "0.13–4.07s: Mặc áo thun rộng cũ + tóc buộc vội + chữ Hook 86px + tiếng Ding ở 3.0s.", "4.07–13.0s: Flare chuyển cảnh -> 10 bộ đồ sang trọng cắt cứng 0.58s/bộ @ 136 BPM + ghim '1m62/50kg' (50px).", "Caption CTA: 'Từ 1 đến 10 bộ nào hợp đi làm chỗ bạn nhất? Lưu lại mai mặc luôn nhé!'"] },
+      { title: "Kịch bản B: Giải Cứu Đồ 'Người Qua Đường' (90s–3p · Xây Nhân Hiệu)", steps: ["0.00–0.08s: Mặc sẵn áo len/sơ mi bỏ thùng tỷ lệ 50:50 trông lùn và dừ -> Hứa sửa đẹp trong 30 giây.", "0.08–0.45s: Mở 2 cúc cổ, xắn tay lộ cổ tay, sơ vin lệch nâng eo lên tỷ lệ 3:7.", "0.45–1.20s: Quy tắc phối màu Sandwich (giày trùng màu thắt lưng/áo) + thêm kính/túi.", "1.20–Kết: Giữ nguyên áo, thay nhanh 3 quần/váy dưới cho 3 hoàn cảnh."] },
+      { title: "Kịch bản C: Boutique 8 Giây / Look (32s · Bán Đồ Thiết Kế Giá Cao)", steps: ["Setup: Tường trung tính + kệ gỗ cao 70cm ngang đùi sau lưng + đèn softbox 45° + nhạc 106 BPM.", "Mỗi Look đúng 8.0s: 2.0s lớp áo trong -> 1.3s jump-cut khoác blazer + túi -> 2.3s xoay 360° hất tóc -> 2.4s bước về camera.", "Góc trái trên chỉ để duy nhất chữ 'look1'..'look4' font Serif 88px."] },
+      { title: "Kịch bản D: Immersive 1 Áo Phối Nhiều Kiểu (75–90s · Chốt Đơn Giỏ Hàng)", steps: ["0.00–4.30s: Montage nhá hàng nhanh 6–7 bộ hoàn chỉnh (0.6s/bộ) dưới banner POV nêu nỗi đau.", "Mỗi sản phẩm (~20s): Bước sát ống kính đưa vải làm mờ nền khoe chất liệu (2s) + hiện Mã SP góc trái.", "Lùi về thảm mặc từng lớp + phối 2 kiểu; dùng chính đồ lót trong của Áo 1 khoác tiếp Áo 2.", "Âm thanh: 92% giọng thoại bạn thân nhanh gọn, tắt nhạc nền, phụ đề 58px ở y=73%."] }
+    ];
+
+    const cases = [
+      { id: 1, handle: "@158的面条", grp: "A", dur: "00:09", stats: "102.2w ♥", note: "当我158秋天已经想好穿什么时！！ #反季节穿搭 #韩系穿搭 — Hành lang trắng, cắt siêu nhanh 0.5s/bộ đón đầu ngược mùa." },
+      { id: 2, handle: "@158的面条", grp: "A", dur: "00:24", stats: "80.3w ♥ · 36.5w Lưu (45.5%)", note: "用49套穿搭开启2026秋日穿搭第一弹 — 4.07s đồ ngủ -> 49 bộ/20s @ 128 BPM, ép người xem Pause & Lưu." },
+      { id: 3, handle: "@六一不是猫", grp: "B", dur: "05:42", stats: "65.3w ♥ · 18.2w Lưu · 15.5w Share", note: "如何摆脱路人感‼️（毛衣穿搭技巧） — Mặc sai kiểu người qua đường rồi sửa tỷ lệ/layer từng bước trực tiếp." },
+      { id: 4, handle: "@155的达不刘", grp: "A", dur: "00:21", stats: "54.9w ♥", note: "用33套穿搭开启我的2026第一弹 #小个子穿搭 — Đóng đinh chiều cao 155cm ngay trong tên kênh, 33 bộ/21s." },
+      { id: 5, handle: "@高原", grp: "C", dur: "00:18", stats: "39.1w ♥", note: "我这套造型 一定会风靡万千少女 #御姐 — Ánh sáng tương phản mạnh, sơ mi đen sơ vin quần âu khí chất chị đẹp." },
+      { id: 6, handle: "@一点都不甜", grp: "A", dur: "00:13", stats: "33.7w ♥ · 17.3w Lưu (51.3%)", note: "我准备好了 #秋冬穿搭 #韩系穿搭 — Kỷ lục 51.3% tỷ lệ Lưu/Tim với công thức layering khăn + áo khoác Hàn." },
+      { id: 7, handle: "@小今的穿搭日记", grp: "A", dur: "00:15", stats: "33.1w ♥", note: "155｜闺蜜 春天真的要来啦！！ #韩剧女主穿搭 — Gọi 'Bạn thân ơi' ngay đầu caption kích thích tag/share, màu pastel." },
+      { id: 8, handle: "@Bahati其琪", grp: "A", dur: "00:10", stats: "31.1w ♥", note: "长相可以基础 但穿搭不能基础！ — Hook meme đối lập cực hot kéo thảo luận và biến hình 1 tuần không trùng." },
+      { id: 9, handle: "@六一不是猫", grp: "B", dur: "05:03", stats: "31.1w ♥", note: "灰色大衣如何摆脱路人感‼️（一衣多穿） — Nhân bản công thức 5 phút cứu 1 chiếc áo dạ xám cơ bản." },
+      { id: 10, handle: "@阿lin拯救花", grp: "B", dur: "01:32", stats: "29.3w ♥ · 14.1w Lưu (48.1%)", note: "沉浸式穿搭！基础款羽绒服一衣多搭 #不露腿穿搭 — 4.3s teaser 7 bộ + cận vải + 92% thoại bạn thân chốt đơn." },
+      { id: 11, handle: "@项斯拉", grp: "C", dur: "00:11", stats: "29.1w ♥", note: "行走在冬夜的冷风中 #御姐穿搭 #轻熟 — Street-snap phố đêm, kính gọng mảnh tri thức (智性感), gió thổi tóc." },
+      { id: 12, handle: "@黄皮巧克李", grp: "D", dur: "00:13", stats: "25.8w ♥", note: "当梨形身材的我决定今年秋冬一定要穿的像个人时 — Tổ hợp 3 nỗi đau: Da vàng (黄皮) + Quả lê (梨形) + 160/102斤." },
+      { id: 13, handle: "@Karen凌道玉", grp: "A", dur: "00:10", stats: "18.9w ♥", note: "这个春天就这样穿！ #粉彩风 — Phối màu pastel tươi sáng nhịp cắt nhanh cho nhóm 20–25 tuổi." },
+      { id: 14, handle: "@由", grp: "D", dur: "00:10", stats: "17.8w ♥", note: "#普通身材日常穿搭 #梨形身材ootd — Tôn vinh vóc dáng đời thường không kéo chân ảo, áo ôm vừa + jeans suông." },
+      { id: 15, handle: "@火火Land", grp: "A", dur: "00:18", stats: "16.9w ♥ · 4.9w Lưu", note: "开春穿搭思路第3弹 #旅游穿搭 — Ảnh bìa ghép ngang 5 dáng street-snap ngoài trời, làm theo series (Phần 3)." },
+      { id: 16, handle: "@又又仔", grp: "B", dur: "00:09", stats: "13.7w ♥ · 1.6w Lưu", note: "一衣多穿之！当我有一件蜜桃乌龙可以搭出…… — 9 giây giải quyết nhiều cách mặc cho 1 món màu khó phối." },
+      { id: 17, handle: "@楠星（155小个子）", grp: "A", dur: "00:19", stats: "12.4w ♥ · 4.0w Lưu", note: "秋冬穿搭公式来咯～ — Ảnh bìa lưới 2×3 chụp góc cố định trong phòng ngủ, đúc kết thành công thức dễ chép." },
+      { id: 18, handle: "@-GuyuanJ", grp: "C", dur: "00:12", stats: "12.1w ♥", note: "我就这样姐一天妹一天 #高智感穿搭 — Chuyển đổi linh hoạt 1 ngày chị đại quyền lực, 1 ngày em gái trẻ trung." },
+      { id: 19, handle: "@佳荔🍊", grp: "C", dur: "04:35", stats: "10.4w ♥ · 3.9w Lưu", note: "轻熟风穿搭 — Tâm sự thử đồ kiểu bạn thân dài 4p35s, giơ sát vải vào cam rồi mặc thử phòng khách." },
+      { id: 20, handle: "@娜娜妹🌟", grp: "D", dur: "00:14", stats: "10.2w ♥", note: "梨形身材显瘦穿搭 — Tập trung che hông rộng đùi to bằng chân váy chữ A & quần cạp cao." },
+      { id: 21, handle: "@老坛4️⃣菜", grp: "D", dur: "02:01", stats: "7.2w ♥", note: "4️⃣招！教梨形姐妹选出显高显瘦显腿长的牛仔裤！ — Giáo dục khách hàng 4 tiêu chí chọn đáy quần/túi sau cho dáng quả lê." },
+      { id: 22, handle: "@郭一一", grp: "C", dur: "00:11", stats: "5.1w ♥ · 2.0w Lưu (38.5%)", note: "当我意识到，过了25岁就得穿点显贵的~ — Bìa 4 frames + Before áo thun -> 11 bộ sang trọng @ 136 BPM." },
+      { id: 23, handle: "@160的小水💦", grp: "D", dur: "00:09", stats: "5.0w ♥", note: "我悟了，梨形五五分这样穿，前男友要哭s了 — Hook hài hước tự trào giải cứu lưng dài chân ngắn (tỷ lệ 5:5)." },
+      { id: 24, handle: "@一桶江山", grp: "C", dur: "00:32", stats: "3.5w ♥ · 6,244 Share", note: "好有体制内高智女人感！ #灰色系 — 4 Looks × 8.0s chuẩn Boutique Studio, kệ gỗ ngang đùi + xoay hất tóc." },
+      { id: 25, handle: "@一曼IFMR", grp: "C", dur: "00:08", stats: "2.9w ♥ · 1.7w Share (58.6%)", note: "幼态不了 那就大大方方 #当我放弃幼态审美后 — Chạm đúng tâm lý tuổi 25+ từ bỏ gu trẻ con, tỷ lệ Share kỷ lục 58.6%!" }
+    ];
+
+    function renderOverview() {
+      document.getElementById("save-ratio-bars").innerHTML = saveRatios.map(item => `
+        <div class="space-y-1">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="font-medium">${item.label}</span>
+            <span class="font-mono font-semibold">${item.metric}</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-[var(--content)] overflow-hidden">
+            <div class="h-full rounded-full" style="width:${Math.min(100, item.pct * 1.5)}%; background:${item.kind === 'share' ? 'var(--warning)' : 'var(--primary)'}"></div>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("pacing-bars").innerHTML = pacingData.map(p => `
+        <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-bold">${p.name}</span>
+            <span class="font-mono px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">${p.cpm} cuts/phút · ${p.shot}</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-[var(--card)] overflow-hidden">
+            <div class="h-full rounded-full bg-[var(--primary)]" style="width:${Math.round((p.cpm / 85) * 100)}%"></div>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+            <span>🎵 ${p.bpm}</span>
+            <span>🎯 ${p.goal}</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    window.showZone = function(key) {
+      const z = zoneInfo[key];
+      if (!z) return;
+      document.getElementById("zone-tag").textContent = z.tag;
+      document.getElementById("zone-title").textContent = z.title;
+      document.getElementById("zone-desc").textContent = z.desc;
+    };
+
+    let activeStyleIdx = 0;
+    function renderStyles() {
+      document.getElementById("style-selector").innerHTML = videoStyles.map((s, idx) => `
+        <button onclick="selectStyle(${idx})" class="px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${
+          idx === activeStyleIdx
+            ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+            : 'bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] hover:opacity-80'
+        }">
+          ${s.name.split(':')[0]} · ${s.badge.split('·')[1].trim()}
+        </button>
+      `).join("");
+
+      const s = videoStyles[activeStyleIdx];
+      document.getElementById("style-detail-container").innerHTML = `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-5">
+          <div class="flex flex-wrap items-start justify-between gap-3 border-b border-[var(--card-border)] pb-4">
+            <div class="space-y-1">
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">${s.badge}</span>
+              <h3 class="text-lg font-bold">${s.name}</h3>
+              <p class="text-xs text-[var(--muted-foreground)]">${s.creator}</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="${s.reportHref}" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">🔍 Mở Báo Cáo Chi Tiết rea-video (HTML)</a>
+              <a href="${s.pdfHref}" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--content)] border border-[var(--border)]">📄 Mở Bản PDF</a>
+            </div>
+          </div>
+
+          <!-- Video Player + Storyboard Preview -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+            <div class="lg:col-span-4 bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3 flex flex-col items-center space-y-2">
+              <div class="text-xs font-semibold text-[var(--muted-foreground)]">Video Mẫu Gốc (1080×1920 30fps)</div>
+              <video src="${s.videoSrc}" controls preload="metadata" class="w-56 rounded-lg border border-[var(--border)] bg-black"></video>
+            </div>
+            <div class="lg:col-span-8 bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3 space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-semibold text-[var(--muted-foreground)]">Bảng Phân Cảnh Shot-by-Shot (storyboard.jpg từ rea-video)</span>
+                <a href="${s.storyboardSrc}" target="_blank" class="text-[var(--primary)] font-semibold">Phóng to ảnh gốc ↗</a>
+              </div>
+              <div class="max-h-96 overflow-y-auto rounded-lg border border-[var(--border)]">
+                <img src="${s.storyboardSrc}" alt="Storyboard" class="w-full h-auto block" />
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${s.metrics.map(([k, v]) => `
+              <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-0.5">
+                <div class="text-xs text-[var(--muted-foreground)]">${k}</div>
+                <div class="text-sm font-semibold">${v}</div>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="space-y-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Cấu Trúc Timeline Từng Khung Hình</h4>
+            ${s.timeline.map(t => `
+              <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+                <div class="sm:w-52 shrink-0">
+                  <div class="font-mono text-xs font-bold text-[var(--primary)]">${t.span}</div>
+                  <div class="text-xs font-semibold">${t.role}</div>
+                </div>
+                <p class="text-xs text-[var(--muted-foreground)]">${t.detail}</p>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="p-3.5 rounded-xl border border-[var(--primary)] bg-[var(--content)] text-xs">
+            <strong>💡 SOP Quay & Dựng Thực Chiến:</strong> ${s.sop}
+          </div>
+        </div>
+      `;
+    }
+    window.selectStyle = function(idx) { activeStyleIdx = idx; renderStyles(); };
+
+    function renderNiches(filter = "all") {
+      const list = filter === "all" ? niches : niches.filter(n => n.group === filter);
+      document.getElementById("niche-grid").innerHTML = list.map(n => `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">${n.age}</span>
+              <span class="text-xs text-[var(--muted-foreground)]">${n.model}</span>
+            </div>
+            <h3 class="text-base font-bold">${n.title}</h3>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed"><strong>Nỗi đau:</strong> ${n.pain}</p>
+            <p class="text-xs leading-relaxed"><strong>SP chủ lực:</strong> ${n.items}</p>
+          </div>
+          <div class="pt-3 border-t border-[var(--card-border)] space-y-2">
+            <div class="text-xs text-[var(--muted-foreground)]"><strong>Tỷ lệ định dạng:</strong> ${n.mix}</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${n.tags.map(tag => `<button onclick="copyText('${tag}')" class="px-2 py-0.5 rounded text-xs font-mono bg-[var(--content)] border border-[var(--card-border)] hover:border-[var(--primary)]">${tag}</button>`).join("")}
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderScripts() {
+      document.getElementById("hooks-list").innerHTML = hooks.map(h => `
+        <div onclick="copyText('${h.vi.replace(/'/g, "\\'")}')" class="p-3 rounded-xl bg-[var(--content)] border border-[var(--card-border)] hover:border-[var(--primary)] cursor-pointer transition space-y-1">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-[var(--primary)]">${h.type}</span>
+            <span class="text-xs text-[var(--muted-foreground)]">📋 Bấm copy</span>
+          </div>
+          <div class="text-sm font-semibold">“${h.vi}”</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Gốc Douyin: ${h.cn}</div>
+        </div>
+      `).join("");
+
+      document.getElementById("qc-list").innerHTML = qcItems.map((q, i) => `
+        <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[var(--content)] border border-[var(--card-border)] cursor-pointer text-xs">
+          <input type="checkbox" class="qc-check mt-0.5 accent-[var(--primary)]" onchange="updateQC()" />
+          <span><strong>#${i + 1}.</strong> ${q}</span>
+        </label>
+      `).join("");
+
+      document.getElementById("master-scripts").innerHTML = masterScripts.map(m => `
+        <div class="p-4 rounded-xl bg-[var(--content)] border border-[var(--card-border)] space-y-2">
+          <h3 class="text-sm font-bold text-[var(--primary)]">${m.title}</h3>
+          <ul class="space-y-1.5 text-xs list-disc pl-4">
+            ${m.steps.map(st => `<li>${st}</li>`).join("")}
+          </ul>
+        </div>
+      `).join("");
+    }
+
+    window.copyText = function(txt) {
+      if (navigator.clipboard) navigator.clipboard.writeText(txt);
+      const toast = document.getElementById("copy-toast");
+      if (toast) { toast.style.opacity = "1"; setTimeout(() => { toast.style.opacity = "0"; }, 1400); }
+    };
+
+    window.updateQC = function() {
+      const checks = document.querySelectorAll(".qc-check");
+      let done = 0; checks.forEach(c => { if (c.checked) done++; });
+      document.getElementById("qc-score").textContent = done === 7 ? "7 / 7 Sẵn sàng đăng!" : `${done} / 7 đạt`;
+    };
+
+    function renderCases() {
+      const q = (document.getElementById("case-search").value || "").toLowerCase();
+      const grp = document.getElementById("case-group").value;
+      const filtered = cases.filter(c => (grp === "all" || c.grp === grp) && (!q || c.handle.toLowerCase().includes(q) || c.note.toLowerCase().includes(q) || c.stats.toLowerCase().includes(q)));
+      const groupBadge = { A: "Lookbook / 1m55", B: "Tutorial / 1 Áo", C: "25+ Khinh Thục", D: "Dáng Quả Lê" };
+      document.getElementById("case-tbody").innerHTML = filtered.map(c => `
+        <tr class="hover:bg-[var(--content)]">
+          <td class="py-2.5 px-2 font-mono text-[var(--muted-foreground)]">${c.id}</td>
+          <td class="py-2.5 px-2 font-bold whitespace-nowrap">${c.handle}</td>
+          <td class="py-2.5 px-2 whitespace-nowrap"><span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${groupBadge[c.grp]}</span></td>
+          <td class="py-2.5 px-2 font-mono whitespace-nowrap">${c.dur}</td>
+          <td class="py-2.5 px-2 font-semibold whitespace-nowrap text-[var(--primary)]">${c.stats}</td>
+          <td class="py-2.5 px-2 min-w-[260px]">${c.note}</td>
+        </tr>
+      `).join("");
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-tab");
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
+        document.getElementById("panel-" + target).classList.remove("hidden");
+        document.querySelectorAll(".tab-btn").forEach(b => {
+          b.className = "tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-medium bg-[var(--card)] text-[var(--muted-foreground)] border border-b-0 border-[var(--card-border)]";
+        });
+        btn.className = "tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]";
+      });
+    });
+
+    document.querySelectorAll(".niche-filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".niche-filter-btn").forEach(b => {
+          b.className = "niche-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--content)] border border-[var(--card-border)]";
+        });
+        btn.className = "niche-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]";
+        renderNiches(btn.getAttribute("data-filter"));
+      });
+    });
+
+    document.getElementById("case-search").addEventListener("input", renderCases);
+    document.getElementById("case-group").addEventListener("change", renderCases);
+
+    renderOverview();
+    renderStyles();
+    renderNiches();
+    renderScripts();
+    renderCases();
+  </script>
+</body>
+</html>

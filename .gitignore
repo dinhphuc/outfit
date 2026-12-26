@@ -2,10 +2,9 @@
 # .gitignore — Dự án Nghiên cứu & Sản xuất Video Thời trang
 # ==========================================================
 
-# 1. Tệp video gốc tải về & media dung lượng lớn
-sample_videos/*.mp4
-sample_videos/*.mov
-sample_videos/*.webm
+# 1. Tệp video thô dung lượng lớn (cho phép sample_videos/*.mp4 nhỏ <15MB để phát trực tiếp trên Web Preview)
+*.mov
+*.webm
 *.mkv
 *.avi
 
